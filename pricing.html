@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Precios — TRADE SENTINEL</title>
+<link rel="canonical" href="https://tradesentinel-pro.github.io/pricing.html">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600&family=JetBrains+Mono&family=Space+Grotesk:wght@500;700&display=swap" rel="stylesheet">
+<style>
+:root{--blue:#00A3FF;--cyan:#22d3ee;--violet:#8b5cf6;--green:#00D97E;--amber:#f0b90b;--bg:#03050b;--panel:#0b1020;
+--border:rgba(120,160,220,.12);--border2:rgba(120,160,220,.26);--text:#e6edf8;--muted:#8497b5;
+--grad:linear-gradient(120deg,var(--cyan),var(--blue) 45%,var(--violet));
+--mono:'JetBrains Mono',ui-monospace,monospace;--disp:'Space Grotesk','Segoe UI',system-ui,sans-serif;--body:'Inter','Segoe UI',system-ui,sans-serif;}
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0;}
+body{font-family:var(--body);background:var(--bg);color:var(--text);line-height:1.7;font-size:16px;}
+body.es .lang-en{display:none !important;} body.en .lang-es{display:none !important;}
+a{color:var(--blue);}
+nav{border-bottom:1px solid var(--border);}
+.wrap{max-width:860px;margin:0 auto;padding:0 24px;}
+.nav-inner{display:flex;justify-content:space-between;align-items:center;height:64px;}
+.logo{font-family:var(--disp);font-size:18px;color:var(--text);text-decoration:none;letter-spacing:.04em;}
+.logo b{color:var(--blue);}
+.lang-toggle{display:flex;border:1px solid var(--border);border-radius:8px;overflow:hidden;}
+.lang-toggle button{background:none;border:none;color:var(--muted);font-family:var(--mono);font-size:13px;padding:5px 12px;cursor:pointer;}
+.lang-toggle button.active{background:var(--blue);color:#fff;}
+main{padding:56px 0 72px;}
+h1{font-family:var(--disp);font-size:clamp(28px,5vw,40px);line-height:1.2;margin-bottom:8px;text-wrap:balance;}
+h2{font-family:var(--disp);font-size:20px;margin:36px 0 10px;}
+p,li{color:#c3cfe2;margin-bottom:12px;}
+ul{padding-left:22px;margin-bottom:12px;}
+.fecha{color:var(--muted);font-size:14px;margin-bottom:28px;}
+footer{border-top:1px solid var(--border);padding:28px 0 40px;font-size:13px;color:var(--muted);}
+footer a{color:var(--muted);margin-right:18px;}
+.planes{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:18px;margin:32px 0 20px;}
+.plan{background:var(--panel);border:1px solid var(--border2);border-radius:14px;padding:26px 22px;display:flex;flex-direction:column;}
+.plan h3{font-family:var(--disp);font-size:18px;margin-bottom:6px;}
+.precio{font-family:var(--disp);font-size:38px;font-variant-numeric:tabular-nums;line-height:1.1;margin:8px 0 2px;}
+.precio small{font-size:15px;color:var(--muted);font-weight:400;}
+.plan p{font-size:14px;flex:1;}
+.btn{display:block;width:100%;text-align:center;background:var(--blue);color:#fff;border:none;border-radius:10px;padding:12px 16px;
+font-family:var(--disp);font-size:15px;cursor:pointer;margin-top:14px;}
+.btn:hover{background:#0b8fe0;} .btn:focus-visible{outline:2px solid var(--cyan);outline-offset:2px;}
+.btn[disabled]{background:#1a2540;color:var(--muted);cursor:default;}
+.nota{background:var(--panel);border:1px solid var(--border);border-radius:12px;padding:16px 18px;font-size:14px;margin-top:14px;}
+</style>
+</head>
+<body class="es" data-t-es="Precios — TRADE SENTINEL" data-t-en="Pricing — TRADE SENTINEL">
+<nav><div class="wrap nav-inner">
+  <a class="logo" href="./"><b>TRADE</b>&nbsp;SENTINEL</a>
+  <div class="lang-toggle"><button id="btn-es" class="active" onclick="elegirIdioma('es')">ES</button><button id="btn-en" onclick="elegirIdioma('en')">EN</button></div>
+</div></nav>
+<main><div class="wrap">
+<h1><span class="lang-es">Precios de TRADE SENTINEL PRO</span><span class="lang-en">TRADE SENTINEL PRO pricing</span></h1>
+<p class="fecha"><span class="lang-es">Licencia del programa para Windows. Elige tu plan y paga con tarjeta.</span><span class="lang-en">License for the Windows program. Choose your plan and pay by card.</span></p>
+<div class="planes">
+<div class="plan">
+  <h3><span class="lang-es">1 año</span><span class="lang-en">1 year</span></h3>
+  <div class="precio">400 <small>USD</small></div>
+  <p><span class="lang-es">Licencia durante 1 año. Pago único, con todas las actualizaciones.</span><span class="lang-en">License for 1 year. One-time payment, all updates included.</span></p>
+  <button class="btn pagar" type="button" data-precio="pri_01m9t4pxtbw0f4wqfa9y1a5wxm"><span class="lang-es">Pagar con tarjeta</span><span class="lang-en">Pay by card</span></button>
+</div>
+<div class="plan">
+  <h3><span class="lang-es">2 años</span><span class="lang-en">2 years</span></h3>
+  <div class="precio">650 <small>USD</small></div>
+  <p><span class="lang-es">Licencia durante 2 años. Pago único, con todas las actualizaciones.</span><span class="lang-en">License for 2 years. One-time payment, all updates included.</span></p>
+  <button class="btn pagar" type="button" data-precio="pri_01m9t4qjjdey96d3xeg0jabtxf"><span class="lang-es">Pagar con tarjeta</span><span class="lang-en">Pay by card</span></button>
+</div>
+<div class="plan">
+  <h3><span class="lang-es">Para siempre</span><span class="lang-en">Lifetime</span></h3>
+  <div class="precio">999 <small>USD</small></div>
+  <p><span class="lang-es">Licencia que no caduca. Pago único, con todas las actualizaciones.</span><span class="lang-en">License that never expires. One-time payment, all updates included.</span></p>
+  <button class="btn pagar" type="button" data-precio="pri_01m9t4qszfdrkbg2r0j3trdner"><span class="lang-es">Pagar con tarjeta</span><span class="lang-en">Pay by card</span></button>
+</div>
+</div>
+<p id="aviso-pago" class="nota" role="status" hidden><span class="lang-es">El pago con tarjeta estará disponible en breve. Mientras tanto puedes pagar desde el propio programa.</span><span class="lang-en">Card payment will be available shortly. Meanwhile you can pay from inside the program.</span></p>
+<div class="nota"><span class="lang-es"><strong>Importante:</strong> al pagar, usa el mismo correo que pondrás en el programa (Credenciales → Email). La licencia se activa sola en unos minutos y te llega un correo de confirmación.</span><span class="lang-en"><strong>Important:</strong> when paying, use the same email you will enter in the program (Credentials → Email). The license activates automatically within minutes and you get a confirmation email.</span></div>
+<div class="nota"><span class="lang-es">Los precios no incluyen los impuestos de tu país, que se calculan y se muestran antes de pagar. El pago lo gestiona Paddle, nuestro vendedor oficial. También puedes pagar con criptomonedas (USDT) desde el programa. Devolución en 14 días: <a href="refund.html">política de reembolsos</a>. Al comprar aceptas los <a href="terms.html">términos de servicio</a>.</span><span class="lang-en">Prices do not include your country's taxes, which are calculated and shown before you pay. Payment is handled by Paddle, our Merchant of Record. You can also pay with crypto (USDT) from inside the program. 14-day refund: <a href="refund.html">refund policy</a>. By purchasing you accept the <a href="terms.html">terms of service</a>.</span></div>
+
+</div></main>
+<footer><div class="wrap">
+  <p><a href="./"><span class="lang-es">Inicio</span><span class="lang-en">Home</span></a><a href="pricing.html"><span class="lang-es">Precios</span><span class="lang-en">Pricing</span></a><a href="terms.html"><span class="lang-es">Términos</span><span class="lang-en">Terms</span></a><a href="privacy.html"><span class="lang-es">Privacidad</span><span class="lang-en">Privacy</span></a><a href="refund.html"><span class="lang-es">Reembolsos</span><span class="lang-en">Refunds</span></a><a href="mailto:trade.sentinel.software@gmail.com">trade.sentinel.software@gmail.com</a></p>
+  <p>© 2026 TRADE SENTINEL</p>
+</div></footer>
+<script>
+function setLang(l){document.body.className=l;document.documentElement.lang=l;
+document.getElementById('btn-es').className=l==='es'?'active':'';document.getElementById('btn-en').className=l==='en'?'active':'';
+document.title=document.body.getAttribute('data-t-'+l);}
+function elegirIdioma(l){try{localStorage.setItem('ts_lang',l);}catch(e){}setLang(l);}
+(function(){var l='es',n='';try{var g=localStorage.getItem('ts_lang');if(g==='es'||g==='en'){l=g;}else{n=navigator.language||'es';l=/^(es|ca|gl|eu)\b/i.test(n)?'es':'en';}}catch(e){}setLang(l);})();
+</script>
+<script src="https://cdn.paddle.com/paddle/v2/paddle.js"></script>
+<script>
+(function(){
+  var TOKEN = "live_3be361ef804a67eddb8e208a2eb";
+  var listo = false;
+  try { if (TOKEN && window.Paddle) { Paddle.Initialize({ token: TOKEN }); listo = true; } } catch (e) {}
+  var botones = document.querySelectorAll(".pagar");
+  for (var i = 0; i < botones.length; i++) {
+    botones[i].addEventListener("click", function () {
+      if (!listo) { document.getElementById("aviso-pago").hidden = false; return; }
+      Paddle.Checkout.open({ items: [{ priceId: this.getAttribute("data-precio"), quantity: 1 }],
+                             settings: { locale: document.body.className === "en" ? "en" : "es", theme: "dark" } });
+    });
+  }
+})();
+</script>
+</body>
+</html>
