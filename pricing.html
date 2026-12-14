@@ -52,28 +52,28 @@ font-family:var(--disp);font-size:15px;cursor:pointer;margin-top:14px;}
 </div></nav>
 <main><div class="wrap">
 <h1><span class="lang-es">Precios de TRADE SENTINEL PRO</span><span class="lang-en">TRADE SENTINEL PRO pricing</span></h1>
-<p class="fecha"><span class="lang-es">Licencia del programa para Windows. Elige tu plan y paga con tarjeta.</span><span class="lang-en">License for the Windows program. Choose your plan and pay by card.</span></p>
+<p class="fecha"><span class="lang-es">Licencia del programa para Windows. Elige tu plan.</span><span class="lang-en">License for the Windows program. Choose your plan.</span></p>
 <div class="planes">
 <div class="plan">
   <h3><span class="lang-es">1 año</span><span class="lang-en">1 year</span></h3>
   <div class="precio">400 <small>USD</small></div>
   <p><span class="lang-es">Licencia durante 1 año. Pago único, con todas las actualizaciones.</span><span class="lang-en">License for 1 year. One-time payment, all updates included.</span></p>
-  <button class="btn pagar" type="button" data-precio="pri_01m9t4pxtbw0f4wqfa9y1a5wxm"><span class="lang-es">Pagar con tarjeta</span><span class="lang-en">Pay by card</span></button>
+  <button class="btn pagar" type="button" data-precio="pri_01m9t4pxtbw0f4wqfa9y1a5wxm" disabled><span class="lang-es">Tarjeta: disponible en breve</span><span class="lang-en">Card: available shortly</span></button>
 </div>
 <div class="plan">
   <h3><span class="lang-es">2 años</span><span class="lang-en">2 years</span></h3>
   <div class="precio">650 <small>USD</small></div>
   <p><span class="lang-es">Licencia durante 2 años. Pago único, con todas las actualizaciones.</span><span class="lang-en">License for 2 years. One-time payment, all updates included.</span></p>
-  <button class="btn pagar" type="button" data-precio="pri_01m9t4qjjdey96d3xeg0jabtxf"><span class="lang-es">Pagar con tarjeta</span><span class="lang-en">Pay by card</span></button>
+  <button class="btn pagar" type="button" data-precio="pri_01m9t4qjjdey96d3xeg0jabtxf" disabled><span class="lang-es">Tarjeta: disponible en breve</span><span class="lang-en">Card: available shortly</span></button>
 </div>
 <div class="plan">
   <h3><span class="lang-es">Para siempre</span><span class="lang-en">Lifetime</span></h3>
   <div class="precio">999 <small>USD</small></div>
   <p><span class="lang-es">Licencia que no caduca. Pago único, con todas las actualizaciones.</span><span class="lang-en">License that never expires. One-time payment, all updates included.</span></p>
-  <button class="btn pagar" type="button" data-precio="pri_01m9t4qszfdrkbg2r0j3trdner"><span class="lang-es">Pagar con tarjeta</span><span class="lang-en">Pay by card</span></button>
+  <button class="btn pagar" type="button" data-precio="pri_01m9t4qszfdrkbg2r0j3trdner" disabled><span class="lang-es">Tarjeta: disponible en breve</span><span class="lang-en">Card: available shortly</span></button>
 </div>
 </div>
-<p id="aviso-pago" class="nota" role="status" hidden><span class="lang-es">El pago con tarjeta estará disponible en breve. Mientras tanto puedes pagar desde el propio programa.</span><span class="lang-en">Card payment will be available shortly. Meanwhile you can pay from inside the program.</span></p>
+<p id="aviso-pago" class="nota" role="status"><span class="lang-es"><strong>El pago con tarjeta estará disponible en breve.</strong> Hoy puedes pagar con USDT desde el propio programa: ábrelo, entra en «Actualiza a TRADE SENTINEL PRO», envía el importe de tu plan a la dirección que te muestra y rellena «He pagado». La licencia se activa sola en unos minutos.</span><span class="lang-en"><strong>Card payment will be available shortly.</strong> Today you can pay with USDT from inside the program: open it, go to “Upgrade to TRADE SENTINEL PRO”, send the amount of your plan to the address it shows and fill in “I have paid”. The license activates automatically within minutes.</span></p>
 <div class="nota"><span class="lang-es"><strong>Importante:</strong> al pagar, usa el mismo correo que pondrás en el programa (Credenciales → Email). La licencia se activa sola en unos minutos y te llega un correo de confirmación.</span><span class="lang-en"><strong>Important:</strong> when paying, use the same email you will enter in the program (Credentials → Email). The license activates automatically within minutes and you get a confirmation email.</span></div>
 <div class="nota"><span class="lang-es">Los precios no incluyen los impuestos de tu país, que se calculan y se muestran antes de pagar. El pago lo gestiona Paddle, nuestro vendedor oficial. También puedes pagar con criptomonedas (USDT) desde el programa. Devolución en 14 días: <a href="refund.html">política de reembolsos</a>. Al comprar aceptas los <a href="terms.html">términos de servicio</a>.</span><span class="lang-en">Prices do not include your country's taxes, which are calculated and shown before you pay. Payment is handled by Paddle, our Merchant of Record. You can also pay with crypto (USDT) from inside the program. 14-day refund: <a href="refund.html">refund policy</a>. By purchasing you accept the <a href="terms.html">terms of service</a>.</span></div>
 
@@ -89,21 +89,6 @@ document.title=document.body.getAttribute('data-t-'+l);}
 function elegirIdioma(l){try{localStorage.setItem('ts_lang',l);}catch(e){}setLang(l);}
 (function(){var l='es',n='';try{var g=localStorage.getItem('ts_lang');if(g==='es'||g==='en'){l=g;}else{n=navigator.language||'es';l=/^(es|ca|gl|eu)\b/i.test(n)?'es':'en';}}catch(e){}setLang(l);})();
 </script>
-<script src="https://cdn.paddle.com/paddle/v2/paddle.js"></script>
-<script>
-(function(){
-  var TOKEN = "live_3be361ef804a67eddb8e208a2eb";
-  var listo = false;
-  try { if (TOKEN && window.Paddle) { Paddle.Initialize({ token: TOKEN }); listo = true; } } catch (e) {}
-  var botones = document.querySelectorAll(".pagar");
-  for (var i = 0; i < botones.length; i++) {
-    botones[i].addEventListener("click", function () {
-      if (!listo) { document.getElementById("aviso-pago").hidden = false; return; }
-      Paddle.Checkout.open({ items: [{ priceId: this.getAttribute("data-precio"), quantity: 1 }],
-                             settings: { locale: document.body.className === "en" ? "en" : "es", theme: "dark" } });
-    });
-  }
-})();
-</script>
+
 </body>
 </html>
